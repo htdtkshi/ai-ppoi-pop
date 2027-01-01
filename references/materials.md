@@ -31,3 +31,11 @@
 - ラーメン（Wikimedia Commons、CC0）：https://commons.wikimedia.org/wiki/Special:FilePath/Ramen_with_eggs.jpg?width=1200
 - ラーメン（Pexels、Freeライセンス）：https://images.pexels.com/photos/31302291/pexels-photo-31302291.jpeg?auto=compress&cs=tinysrgb&w=1200
 - ラーメン（Pexels、Freeライセンス）：https://images.pexels.com/photos/6249221/pexels-photo-6249221.jpeg?auto=compress&cs=tinysrgb&w=1200
+
+## 同梱写真（references/photos/）
+
+ネットワーク制限で素材サイトへ接続できない環境向けに、写真そのものを同梱している。
+
+- yakitori.jpg：焼き鳥（Wikimedia Commons、CC0）
+- ramen-cc0.jpg：ラーメン（Wikimedia Commons、CC0）
+- ramen-pexels.jpg：ラーメン（Pexels、Freeライセンス）
