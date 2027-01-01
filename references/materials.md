@@ -39,6 +39,6 @@
 - yakitori.jpg：焼き鳥（Wikimedia Commons、CC0）
 - ramen-cc0.jpg：ラーメン（Wikimedia Commons、CC0）
 - ramen-pexels.jpg：ラーメン（Pexels、Freeライセンス）
-- yakiimo.jpg：焼き芋（Wikimedia Commons、パブリックドメイン）
+- yakiimo.jpg：大学芋（Wikimedia Commons、CC0）
 - cookie.jpg：クッキー（Wikimedia Commons、CC0）
 - bento.jpg：幕の内弁当（Wikimedia Commons、CC0）
