@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+<!-- 部品集：必要な部品をコピーして使う。色と文字は差し替える -->
+<!-- 集中線 -->
+<g id="concentration"><path d="M0,0 L40,6 L0,12 Z" fill="#f5c400"/></g>
+<!-- 星形バッジ -->
+<g id="star-badge"><polygon points="50,0 62,35 98,35 68,57 79,92 50,70 21,92 32,57 2,35 38,35" fill="#e60012" stroke="#fff" stroke-width="4"/></g>
+<!-- 吹き出し -->
+<g id="speech"><ellipse cx="70" cy="45" rx="68" ry="42" fill="#fff" stroke="#222" stroke-width="4"/><path d="M40,80 L30,105 L65,84 Z" fill="#fff" stroke="#222" stroke-width="4"/></g>
+<!-- ハーフトーン -->
+<g id="halftone"><circle cx="10" cy="10" r="4" fill="#222"/><circle cx="30" cy="10" r="4" fill="#222"/><circle cx="20" cy="28" r="4" fill="#222"/></g>
+<!-- 爆発枠 -->
+<g id="burst"><polygon points="60,0 72,30 105,18 88,48 120,60 88,72 105,102 72,90 60,120 48,90 15,102 32,72 0,60 32,48 15,18 48,30" fill="#ffd400" stroke="#e60012" stroke-width="4"/></g>
+</svg>
