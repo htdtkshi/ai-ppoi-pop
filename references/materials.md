@@ -21,3 +21,13 @@
 - PAKUTASO https://www.pakutaso.com/
 
 写真内に文字やロゴが写り込んでいないか確認し、確認できない素材は使わない。
+
+
+## 直接画像URL（2027-01-01に取得確認済み）
+
+ページURLではなく、次の直接画像URLから取得する。取得できない場合は線画強化へ切り替える。
+
+- 焼き鳥（Wikimedia Commons、CC0）：https://commons.wikimedia.org/wiki/Special:FilePath/Typical_yakitori_001.jpg?width=1200
+- ラーメン（Wikimedia Commons、CC0）：https://commons.wikimedia.org/wiki/Special:FilePath/Ramen_with_eggs.jpg?width=1200
+- ラーメン（Pexels、Freeライセンス）：https://images.pexels.com/photos/31302291/pexels-photo-31302291.jpeg?auto=compress&cs=tinysrgb&w=1200
+- ラーメン（Pexels、Freeライセンス）：https://images.pexels.com/photos/6249221/pexels-photo-6249221.jpeg?auto=compress&cs=tinysrgb&w=1200
